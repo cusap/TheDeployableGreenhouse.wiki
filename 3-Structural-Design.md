@@ -15,4 +15,7 @@ Create a fish mouth of a diameter 1" greater than that of the larger component t
 For this method, drill one end, and then measure 4' from the minimum point of your fish mouth, to where the minimum point of the fish mouth on the other end will be. Then repeat the first step on the other end. Make sure to use a long piece that allows these trimmings to be made.
 For either of these methods, the cuts must be made around 3" from a bamboo notch. 
 Once all your members are ready, try to fit them in your required arrangement, using truck straps to hold the orthogonal members in place. Hook the truck straps onto the hollow inside of the bamboo pieces as so. ![here](images/truck straps.PNG)
-3. To join the orthogonal components together, use a method of making unions using galvanized studs. ![studs](images/union.PNG). Drill holes for the hooks on the larger diameter bamboo, and holes for the threaded wire on the smaller diameter bamboo. Use a
+3. To join the orthogonal components together, use a method of making unions using galvanized studs. ![studs](images/union.PNG). Drill holes for the hooks on the larger diameter bamboo, and holes for the threaded wire on the smaller diameter bamboo. Use a drill guide to make an initial mark, and then go over that with a 1/4" dia rod, or one that is slightly larger than your threaded rod. 
+
+***
+
