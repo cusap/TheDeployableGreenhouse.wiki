@@ -17,5 +17,9 @@ For either of these methods, the cuts must be made around 3" from a bamboo notch
 Once all your members are ready, try to fit them in your required arrangement, using truck straps to hold the orthogonal members in place. Hook the truck straps onto the hollow inside of the bamboo pieces as so. ![here](images/truck straps.PNG)
 3. To join the orthogonal components together, use a method of making unions using galvanized studs. ![studs](images/union.PNG). Drill holes for the hooks on the larger diameter bamboo, and holes for the threaded wire on the smaller diameter bamboo. Use a drill guide to make an initial mark, and then go over that with a 1/4" dia rod, or one that is slightly larger than your threaded rod. 
 Refer to the image below to understand how to create the union. 
+Ensure each member is orthogonal and then tighten the screws with a wrench.
 
+### Vertical Components
+TheDeployableGreenhouse has a slanted roof to maximize the amount of sunlight entering, which affects the length of the vertical bamboo members. One end will have longer bamboo pieces (in our case 10') and the other will have shorter bamboo pieces (in our case 5.5'). Bamboo pieces of diameter smaller than those used in the flooring should be used for the vertical components (in our case 4").
+1. Consider one end of the flooring first. Let us use the shorter (5.5') bamboo components for this end. Place your bamboo piece over one corner where the orthogonal floor members are joined, and consider how many points of contact are made. Shape the end of your bamboo piece to fit these parts accordingly. Use a cylindrical drill, chisel and rasp as per your needs. In our case, we made an outline of the diameter corresponding to the major horizontal bamboo piece that the vertical member would be resting on, and then used a . 
 
