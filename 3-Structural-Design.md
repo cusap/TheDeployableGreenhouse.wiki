@@ -21,5 +21,18 @@ Ensure each member is orthogonal and then tighten the screws with a wrench.
 
 ### Vertical Components
 TheDeployableGreenhouse has a slanted roof to maximize the amount of sunlight entering, which affects the length of the vertical bamboo members. One end will have longer bamboo pieces (in our case 10') and the other will have shorter bamboo pieces (in our case 5.5'). Bamboo pieces of diameter smaller than those used in the flooring should be used for the vertical components (in our case 4").
-1. Consider one end of the flooring first. Let us use the shorter (5.5') bamboo components for this end. Place your bamboo piece over one corner where the orthogonal floor members are joined, and consider how many points of contact are made. Shape the end of your bamboo piece to fit these parts accordingly. Use a cylindrical drill, chisel and rasp as per your needs. In our case, we made an outline of the diameter corresponding to the major horizontal bamboo piece that the vertical member would be resting on, and then used a . 
+1. Consider one end of the flooring first. Let us use the shorter (5.5') bamboo components for this end. Place your bamboo piece over one corner where the orthogonal floor members are joined, and consider how many points of contact are made. Shape the end of your bamboo piece to fit these parts accordingly. Use a cylindrical drill, chisel and rasp as per your needs. In our case, we made used a cylindrical drill with a disc size corresponding to the diameter of the major horizontal bamboo piece that the vertical member would be resting on, and drilled straight through the ends. Then using approximately the same angles, make an outline connecting the 2 holes with rounded edges and use a hand saw to cut the edges. Use a rasp to further shape and smooth out the edges. 
+2. Use the same method as outlined above to create the unions for the vertical components as well. Drill holes for just the threaded rod on the horizontal component on which the vertical component will be resting on, and drill holes for the threaded rod which will also have the hook attached to it for the vertical bamboo components. Use a tool to make the holes larger so that the hooks and threaded rods can easily pass through. When assembling, first pass the hook through vertically through the holes in the horizontal piece. Then place the vertical member over the hook, resting on the corner of the horizontal member. Then pass the threaded rod through the hook, and tighten it using nuts and a wrench, maintaining verticality. 
+Repeat the process for every vertical member. For our design, we used the above process for 4 members at the corners of the structure, and used smaller diameter pieces (not hollow) to form truss structures and give further stability.
+**For truss design and slanted roof:**
+
+Use small diameter bamboo pieces (1.5" in our case), that are not hollow for the truss and roof design. 
+1. Use a bamboo piece that connects the shorter vertical components to the longer vertical components, maintaining an angle of 30 degrees (for optimal sunlight entry). Use a method of lashing using rope to join the ends of this piece to the vertical members. Repeat for other side.
+2. Where the middle horizontal component is connected at the base (that divides the base into 2 equal squares), drill 1 hole on the longer bamboo piece (8' for our case), that does not go through, corresponding to the diameter of the bamboo pieces which will be placed inside them (1.5" in our case). Place the bamboo inside the hole, and join it to the slanted member using another lashing. Repeat for other side.
+3. 
+
+
+**For Collapsible Diagrid Structure:**
+1. 
+
 
