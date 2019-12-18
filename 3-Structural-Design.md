@@ -24,6 +24,7 @@ TheDeployableGreenhouse has a slanted roof to maximize the amount of sunlight en
 1. Consider one end of the flooring first. Let us use the shorter (5.5') bamboo components for this end. Place your bamboo piece over one corner where the orthogonal floor members are joined, and consider how many points of contact are made. Shape the end of your bamboo piece to fit these parts accordingly. Use a cylindrical drill, chisel and rasp as per your needs. In our case, we made used a cylindrical drill with a disc size corresponding to the diameter of the major horizontal bamboo piece that the vertical member would be resting on, and drilled straight through the ends. Then using approximately the same angles, make an outline connecting the 2 holes with rounded edges and use a hand saw to cut the edges. Use a rasp to further shape and smooth out the edges. 
 2. Use the same method as outlined above to create the unions for the vertical components as well. Drill holes for just the threaded rod on the horizontal component on which the vertical component will be resting on, and drill holes for the threaded rod which will also have the hook attached to it for the vertical bamboo components. Use a tool to make the holes larger so that the hooks and threaded rods can easily pass through. When assembling, first pass the hook through vertically through the holes in the horizontal piece. Then place the vertical member over the hook, resting on the corner of the horizontal member. Then pass the threaded rod through the hook, and tighten it using nuts and a wrench, maintaining verticality. 
 Repeat the process for every vertical member. For our design, we used the above process for 4 members at the corners of the structure, and used smaller diameter pieces (not hollow) to form truss structures and give further stability.
+
 **For truss design and slanted roof:**
 
 Use small diameter bamboo pieces (1.5" in our case), that are not hollow for the truss and roof design. 
@@ -33,6 +34,14 @@ Use small diameter bamboo pieces (1.5" in our case), that are not hollow for the
 
 
 **For Collapsible Diagrid Structure:**
-1. 
+The collapsible diagrid structure aligns with the concept of the greenhouse being "deployable", and can be multipurpose. In winters or areas with cold climate, stack filled water bottles inside the grids, which will produce a heating effect since water has a high thermal mass. In summers or tropical regions, the diagrid structure can be used to stack pots or any other basins that can hold plants, using a number of hydroponic methods, such as a drip system. See the link: [Stack-able Hydroponics Systems ](https://homesteading.com/hydroponic-systems-round-up-33-best-hydroponic-ideas-for-your-garden/)
+1. To create the diagrid, use small diameter bamboo that was used for the truss design and slanted roof (1.5" in our case). Place your bamboo pieces in a "cross" arrangement, with pieces diagonally intersecting. The dimensions of each individual grid should be 1:2 width to length (1" x 2" in our case). Use a measuring tape to measure these dimensions roughly, and mark them. Then use a lashing technique (similar to the previous one described) to join wherever there are intersections of bamboo. Use the following steps as a guide:
+* Start by creating the knot about 2" away from the actual intersection.Create a simple knot on the lower bamboo piece and make the rope go through the knot once before tying it. Once that is secure, move the knot right at the intersection to complete the next few steps. 
+* Use the longer piece of rope to to wrap the two pieces together, about 5-6 times. 
+* Then pass the rope in between the two pieces and repeat this 3-4 times, tightening it each time. 
+* Tie another knot at the end to secure it in place. 
+Repeat this process wherever there are intersections.
+2. Once the (rough) diagrid structure is prepared, measure the dimensions on which the structure will be placed on (in our case 4' x 10'). Measure and mark those dimensions (+2" to give room for error) on the diagrid structure, and use a hand saw to saw off the extra lengths. Tip: do this with the structure stretched out fully, not lax. 
+3.    
 
 
